@@ -1,0 +1,11 @@
+# School gate — student face recognition & registration (OpenCV/LBPH system).
+# Install with:  pip install -r requirements.txt
+opencv-contrib-python-headless>=4.5.5
+numpy>=1.21
+
+# Notes:
+# - `opencv-contrib-python-headless` includes the LBPH face recognizer
+#   (`cv2.face`) and the bundled face Haar cascade, but skips GUI/display
+#   libraries — the enrollment and gate-check loops run without a window.
+# - On a machine that wants to show the enrollment/gate windows, use
+#   `opencv-contrib-python` instead (it additionally needs libGL etc.).

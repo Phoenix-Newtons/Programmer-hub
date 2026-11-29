@@ -10,3 +10,6 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# School gate runtime data (enrolled photos, model, registries, attendance log)
+data/
+
